@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Tags -->
+    <title>Tatu Preparações | Especialistas em Motores MWM Sprint</title>
+    <meta name="description" content="Tatu Preparações — Especialistas em motores MWM Sprint. Realizamos projetos, restaurações e preparações em motores diesel com potência e precisão." />
+    <meta name="keywords" content="motores MWM Sprint, motor diesel, preparação de motor diesel, restauração de motor, F250, Silverado, RAM, Tatu Preparações, MWM" />
+    
+    <!-- Performance: Preconnect to Wistia CDN -->
+    <link rel="preconnect" href="https://fast.wistia.com">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&family=Orbitron:wght@500;700&family=Black+Ops+One&display=swap" rel="stylesheet">
+    
+    <style>
+      /* Professional smooth scroll */
+      html {
+        scroll-behavior: smooth;
+      }
+      /* Custom font-family utilities for Tailwind */
+      .font-heading {
+        font-family: 'Bebas Neue', sans-serif;
+      }
+      .font-body {
+        font-family: 'Roboto', sans-serif;
+      }
+      /* Custom text-shadow for neon effect */
+      .text-shadow-neon {
+        text-shadow: 0 0 5px #FF0000, 0 0 10px #FF0000, 0 0 15px #FF0000;
+      }
+      /* Custom animation for logo with lift effect */
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px) scale(0.98); }
+        to { opacity: 1; transform: translateY(0) scale(1); }
+      }
+      .animate-fade-in {
+        animation: fadeIn 1s ease-out forwards;
+      }
+      /* Animation for scroll-down indicator */
+      @keyframes bounce-subtle {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-8px); }
+      }
+      .animate-bounce-subtle {
+        animation: bounce-subtle 2s infinite ease-in-out;
+      }
+      /* Animation delay utility */
+      .animation-delay-300 {
+        animation-delay: 300ms;
+      }
+      /* Performance: Use a lightweight CSS background pattern instead of a heavy image */
+      body {
+        background-color: #0a0a0a;
+        background-image: linear-gradient(45deg, rgba(255,255,255,0.01) 25%, transparent 25%),
+                          linear-gradient(-45deg, rgba(255,255,255,0.01) 25%, transparent 25%),
+                          linear-gradient(45deg, transparent 75%, rgba(255,255,255,0.01) 75%),
+                          linear-gradient(-45deg, transparent 75%, rgba(255,255,255,0.01) 75%);
+        background-size: 2px 2px;
+        background-attachment: fixed;
+      }
+
+      /* New Logo Carousel Styles */
+      .logo-carousel-container {
+        text-align: center;
+        overflow: hidden;
+        position: relative;
+      }
+      .carousel-title {
+        font-family: 'Bebas Neue', sans-serif;
+        font-size: 3rem;
+        letter-spacing: 2px;
+        margin-bottom: 2.5rem;
+        color: #E50000;
+        text-transform: uppercase;
+      }
+      .logo-carousel {
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        width: 100%;
+        position: relative;
+      }
+      .logos-slide {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: scroll 40s linear infinite;
+      }
+      .brand-name {
+        font-family: 'Bebas Neue', sans-serif;
+        font-size: 2.5rem;
+        text-transform: uppercase;
+        color: #666;
+        letter-spacing: 2px;
+        margin: 0 30px;
+        transition: color 0.4s ease-in-out;
+        white-space: nowrap;
+      }
+      .brand-name:hover {
+        color: #f5f5f5;
+      }
+      @keyframes scroll {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-100%);
+        }
+      }
+      @media (max-width: 768px) {
+        .carousel-title {
+          font-size: 2rem;
+        }
+        .brand-name {
+          font-size: 2rem;
+          margin: 0 20px;
+        }
+      }
+
+      /* Preloader Styles */
+      .preloader {
+        position: fixed;
+        inset: 0;
+        background-color: #0a0a0a;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+        transition: opacity 0.75s ease, visibility 0.75s ease;
+        opacity: 1;
+        visibility: visible;
+      }
+      .preloader-hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+      @keyframes pulse-logo {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.05); opacity: 0.8; }
+      }
+      .preloader-logo {
+        max-width: 300px;
+        width: 70vw;
+        animation: pulse-logo 2s infinite ease-in-out;
+      }
+    </style>
+    
+    <!-- Wistia Video Embed -->
+    <script src="https://fast.wistia.com/player.js" async></script>
+    <style>
+      /* Video swatch */
+      wistia-player[media-id='o6w349jzju']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/o6w349jzju/swatch'); display: block; filter: blur(5px); padding-top:177.78%; }
+      wistia-player[media-id='sozswlyrkm']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/sozswlyrkm/swatch'); display: block; filter: blur(5px); padding-top:177.78%; }
+      wistia-player[media-id='hh0z26iijk']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/hh0z26iijk/swatch'); display: block; filter: blur(5px); padding-top:177.78%; }
+      wistia-player[media-id='bcgqekpg4c']:not(:defined) { background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/bcgqekpg4c/swatch'); display: block; filter: blur(5px); padding-top:177.78%; }
+    </style>
+
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-2eFRLHOy.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
